@@ -5,25 +5,12 @@
 To create an accurate simulation of the flight path of the NASA Improved Orion Sounding Rocket in Python and return values for the rocket’s apogee, downrange, max speed, and flight time, as well as plots of the rocket’s altitude, speed, acceleration, and drag curve. 
 
 ## **Model:**
-
+Equations of Motion:
 ```math
-\begin{aligned}
-\frac{dx}{dt} &= v_x,
-\frac{dy}{dt} &= v_y, 
-\frac{dv_x}{dt} &= \frac{T - D}{m}\,u_x, 
-\frac{dv_y}{dt} &= \frac{T - D}{m}\,u_y - g, 
-v &= \sqrt{v_x^2 + v_y^2}
-\end{aligned}
+\frac{dx}{dt}&=v_x,\frac{dy}{dt}&=v_y, \frac{dv_x}{dt}&=\frac{T - D}{m}\,u_x, \frac{dv_y}{dt}&=\frac{T - D}{m}\,u_y - g, v&=\sqrt{v_x^2 + v_y^2}
 ```
 
 ```math
-\begin{aligned}
-T(t) &=
-\begin{cases}
-T_1 & 0 \le t < t_s \\
-T_2 & t_s \le t < t_b \\
-0 & t \ge t_b
-\end{cases}, \\
 m(t) &=
 \begin{cases}
 m_0 - \dot{m}_1 t & 0 \le t < t_s \\
