@@ -102,4 +102,4 @@ Open [`sounding_rocket_trajectory_simulation.ipynb`](sounding_rocket_trajectory_
 
 
 ## Acknowledgment
-I developed this project with assistance from an AI tutor, which I used to learn the underlying concepts, debug code, and review explanations. I wrote, ran, and verified the simulation myself.
+I developed this project with generative AI assistance, which I used to learn the underlying concepts, debug code, and review explanations. I wrote, ran, and verified the simulation myself.
