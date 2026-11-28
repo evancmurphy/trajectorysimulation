@@ -29,4 +29,36 @@ Drag:
 |thrust2|Thrust during the sustain phase|17,790|N|
 |t_switch|Time when the rocket switches from the boost phase to sustain phase|6|s|
 |t_burn|Total burn time|24|s|
+|mdot1|Fuel burn rate during boost phase|30.21|kg/s|
+|mdot2|Fuel burn rate during sustain phase|6.04|kg/s|
+
+<details>
+  <summary> Drag coefficient vs. Mach number table</summary>
+  
+|Mach|Cd|
+|---|---|
+|0.0|0.61|
+|0.2|0.61|
+|0.4|0.62|
+|0.6|0.64|
+|0.7|0.66|
+|0.8|0.71|
+|0.9|0.81|
+|0.95|0.91|
+|1.0|1.04|
+|1.05|1.11|
+|1.1|1.14|
+|1.2|1.11|
+|1.4|1.04|
+|1.6|0.96|
+|2.0|0.84|
+|2.5|0.74|
+|3.0|0.68|
+|3.5|0.63|
+|4.0|0.60|
+|5.0|0.56|
+|6.0|0.52|
+|7.0|0.51|
+  
+</details>
 
