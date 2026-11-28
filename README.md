@@ -7,15 +7,11 @@ To create an accurate simulation of the flight path of the NASA Improved Orion S
 ## **Model:**
 
 ```math
-\begin{aligned}
-\frac{dx}{dt} &= v_x, \\
-\frac{dy}{dt} &= v_y, \\
-\frac{dv_x}{dt} &= \frac{T - D}{m}\,u_x, \\
-\frac{dv_y}{dt} &= \frac{T - D}{m}\,u_y - g, \\
-u_x &= \frac{v_x}{v}, \\
-u_y &= \frac{v_y}{v}, \\
+\frac{dx}{dt} &= v_x,
+\frac{dy}{dt} &= v_y, 
+\frac{dv_x}{dt} &= \frac{T - D}{m}\,u_x, 
+\frac{dv_y}{dt} &= \frac{T - D}{m}\,u_y - g, 
 v &= \sqrt{v_x^2 + v_y^2}
-\end{aligned}
 ```
 
 ```math
