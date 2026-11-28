@@ -76,3 +76,9 @@ Air density:
   
 </details>
 
+## **Results**
+||Simulated Value|Published Value|Percent Error|
+|---|---|---|---|
+|Apogee(km)|104.5|100|4.5%|
+|Flight Time(s)|309.1|300|3.03%|
+
