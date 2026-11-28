@@ -1,10 +1,10 @@
-# trajectorysimulation
+# Sounding Rocket Trajectory Simulation
 2D trajectory simulation of a two-phase sounding rocket in Python, with Mach-dependent drag and a standard-atmosphere model, compared against published flight data. 
 
-## **Goal:**
+## Goal
 To create an accurate simulation of the flight path of the NASA Improved Orion Sounding Rocket in Python and return values for the rocket’s apogee, downrange, max speed, and flight time, as well as plots of the rocket’s altitude, speed, acceleration, and drag curve. 
 
-## **Model:**
+## Model
 Equations of Motion:
 ```math
 \frac{dx}{dt} = v_x,\frac{dy}{dt} = v_y, \frac{dv_x}{dt} = \frac{T - D}{m}\,u_x, \frac{dv_y}{dt} = \frac{T - D}{m}\,u_y - g, v = \sqrt{v_x^2 + v_y^2}
@@ -26,7 +26,7 @@ Air density:
 \rho(y) = \rho_0\,e^{-y/H}
 ```
 
-**Parameters:**
+Parameters:
 |Symbol|Meaning|Value|Units|
 |---|---|---|---|
 |g|Force of acceleration due to gravity|9.81|m/s^2|
@@ -76,17 +76,19 @@ Air density:
   
 </details>
 
-## **Results**
+## Results
 ||Simulated Value|Published Value|Percent Error|
 |---|---|---|---|
-|Apogee(km)|104.5|100|4.5%|
-|Flight Time(s)|309.1|300|3.03%|
+|Apogee(km)|104.5|~100|4.5%|
+|Flight Time(s)|309.1|~300|3.03%|
+|Downrange(km)|61.2|N/A||
+|Max Speed(km/s)|1.36|N/A||
 
 ![Results](results.png)
 
 [Full Technical Write-up](trajectorysimulationreport.pdf)
 
-## **Assumptions and Limitations**
+## Assumptions and Limitations
  - Point-mass model: no rotation or angle of attack
  - Constant thrust and burn rate within each phase
  - Constant specific impulse, constant scale height
@@ -94,10 +96,10 @@ Air density:
  - Simplified assumptions for air density and air temperature
  - No wind, non-rotating Earth
 
-## **How to Run**
+## How to Run
 Open `sounding_rocket_trajectory_simulation.ipynb` in Google Colab and run all cells in order. Requires Python 3 with NumPy, SciPy, and Matplotlib.
 
 
 
-## **Acknowledgement**
+## Acknowledgment
 I developed this project with assistance from an AI tutor, which I used to learn the underlying concepts, debug code, and review explanations. I wrote, ran, and verified the simulation myself.
