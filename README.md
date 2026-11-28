@@ -33,8 +33,8 @@ Air density:
 |rho0|Air density at sea level|1.225|kg/m^3|
 |H|Scale height|7500|m|
 |gamma|Ratio of specific heats for air|1.4|unitless|
-|R|Gas constant for air|287|J/(kg*K)
-|theta|Launch angle|1.48|radians|
+|R|Gas constant for air|287|J/(kg·K)|
+|theta|Launch angle|85|degrees|
 |d|Principal diameter of the rocket|0.3556|m|
 |A|Frontal area of the rocket|0.099|m^2|
 |m0|Total mass of the rocket|514|kg|
@@ -81,8 +81,23 @@ Air density:
 |---|---|---|---|
 |Apogee(km)|104.5|100|4.5%|
 |Flight Time(s)|309.1|300|3.03%|
+
 ![Results](results.png)
 
 [Full Technical Write-up](trajectorysimulationreport.pdf)
 
+## **Assumptions and Limitations**
+ - Point-mass model: no rotation or angle of attack
+ - Constant thrust and burn rate within each phase
+ - Constant specific impulse, constant scale height
+ - Estimated drag coefficient, real values were not published
+ - Simplified assumptions for air density and air temperature
+ - No wind, non-rotating Earth
 
+## **How to Run**
+Open `sounding_rocket_trajectory_simulation.ipynb` in Google Colab and run all cells in order. Requires Python 3 with NumPy, SciPy, and Matplotlib.
+
+
+
+## **Acknowledgement**
+I developed this project with assistance from an AI tutor, which I used to learn the underlying concepts, debug code, and review explanations. I wrote, ran, and verified the simulation myself.
