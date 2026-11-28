@@ -15,7 +15,7 @@ m(t) = m0 - \int \dot{m} dt
 ```
 Drag: 
 ```math
-D = \tfrac{1}{2}\,\rho\,C_d(M)\,A\,v^2
+D = \tfrac{1}{2}\,\rho\,v^2\,A\,C_d
 ```
 Speed of sound:
 ```math
