@@ -1,5 +1,5 @@
 # Sounding Rocket Trajectory Simulation
-2D trajectory simulation of a two-phase sounding rocket in Python, with Mach-dependent drag and a standard-atmosphere model, compared against published flight data. 
+2D trajectory simulation of the NASA Improved Orion sounding rocket in Python, with Mach-dependent drag and a standard-atmosphere model, compared against published flight data. 
 
 ## Goal
 To create an accurate simulation of the flight path of the NASA Improved Orion Sounding Rocket in Python and return values for the rocket’s apogee, downrange, max speed, and flight time, as well as plots of the rocket’s altitude, speed, acceleration, and drag curve. 
