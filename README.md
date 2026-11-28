@@ -21,15 +21,15 @@ m_0 - m_p & t \ge t_b
 \dot{m}_1 &= r\,\dot{m}_2
 \end{aligned}
 ```
-
+Drag: 
 ```math
-D = \tfrac{1}{2}\,\rho\,C_d(M)\,A\,v^2, \quad M = \frac{v}{a}
+D = \tfrac{1}{2}\,\rho\,C_d(M)\,A\,v^2
 ```
-
+Speed of sound:
 ```math
 a = \sqrt{\gamma\,R\,T_{\text{air}}}
 ```
-
+Air density:
 ```math
 \rho(y) = \rho_0\,e^{-y/H}
 ```
