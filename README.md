@@ -97,7 +97,7 @@ Parameters:
  - No wind, non-rotating Earth
 
 ## How to Run
-Open `sounding_rocket_trajectory_simulation.ipynb` in Google Colab and run all cells in order. Requires Python 3 with NumPy, SciPy, and Matplotlib.
+Open [`sounding_rocket_trajectory_simulation.ipynb`](sounding_rocket_trajectory_simulation.ipynb) in Google Colab and run all cells in order. Requires Python 3 with NumPy, SciPy, and Matplotlib.
 
 
 
