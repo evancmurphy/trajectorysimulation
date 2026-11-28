@@ -79,7 +79,7 @@ Parameters:
 ## Results
 ||Simulated Value|Published Value|Percent Error|
 |---|---|---|---|
-|Apogee(km)|104.5|~100|4.5%|
+|Apogee(km)|104.5|~100|4.51%|
 |Flight Time(s)|309.1|~300|3.03%|
 |Downrange(km)|61.2|N/A|N/A|
 |Max Speed(km/s)|1.36|N/A|N/A|
