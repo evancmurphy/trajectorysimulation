@@ -81,4 +81,8 @@ Air density:
 |---|---|---|---|
 |Apogee(km)|104.5|100|4.5%|
 |Flight Time(s)|309.1|300|3.03%|
+![Results](results.png)
+
+[Full Technical Write-up](trajectorysimulationreport.pdf)
+
 
